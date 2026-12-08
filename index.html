@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="ja" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>湯原歯科クリニック（非公式のデザイン提案）</title>
+<meta name="description" content="所沢市東狭山ヶ丘の湯原歯科クリニックの公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。医院とは関係ありません。">
+<meta name="theme-color" content="#fbfbf6">
+<link rel="preload" as="image" href="img/rec.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Quicksand:wght@500;700&family=Zen+Kaku+Gothic+Antique:wght@400;500;700&display=swap">
+<script>document.documentElement.className = "js";</script>
+<style>
+:root{
+  --bg:#fbfbf6;--sky:#eef4f9;--lem:#fbf4cf;--blue:#1f62a8;--blueD:#174b82;--leaf:#86bf3e;--leafD:#4f8a1c;
+  --ink:#1e2a36;--mut:#5b6774;--line:#dbe2e8;--tooth:#f6ecd3;--pulp:#efa29b;--decay:#6b4a2e;
+  --f-hd:"Kiwi Maru","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
+  --f-tx:"Zen Kaku Gothic Antique","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-nu:"Quicksand","Avenir Next","Segoe UI",sans-serif;
+  --hd:72px;--pad:max(20px,5vw);--max:1160px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-tx);font-size:16px;line-height:1.95;letter-spacing:.04em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+.sec{padding-block:clamp(84px,11vw,150px)}
+.w{display:inline-block;white-space:nowrap}
+.lab{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem;font-family:var(--f-nu);font-weight:700;font-size:.82rem;letter-spacing:.18em;color:var(--blue);text-transform:uppercase}
+.lab::before{content:"";width:22px;height:2px;background:var(--leaf)}
+.lab span{font-family:var(--f-tx);font-weight:500;text-transform:none;letter-spacing:.12em;color:var(--mut)}
+.h2{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.6;letter-spacing:.08em;margin:0;text-wrap:balance}
+.lead{max-width:36em;margin:1.2rem 0 0;color:var(--mut)}
+.ch{display:inline-block}
+.btn{display:inline-flex;align-items:center;gap:.7rem;min-height:52px;padding:0 1.6rem;border:1.5px solid var(--blue);color:var(--blue);text-decoration:none;font-weight:700;letter-spacing:.1em;transition:background .3s,color .3s}
+@media (hover:hover){.btn:hover{background:var(--blue);color:#fff}}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:40;height:var(--hd);transition:background .35s,box-shadow .35s}
+.hd.sc{background:rgba(251,251,246,.94);box-shadow:0 1px 0 var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.hd-in{height:100%;display:flex;align-items:center;gap:1.6rem;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;margin-right:auto;min-width:0}
+.logo img{width:44px;height:auto;border-radius:6px}
+.logo span{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+.logo small{font-size:.66rem;letter-spacing:.14em;color:var(--mut)}
+.logo b{font-family:var(--f-hd);font-weight:500;font-size:1.12rem;letter-spacing:.1em;white-space:nowrap}
+.hd-l{display:flex;gap:1.5rem;font-size:.86rem;font-weight:500}
+.hd-l a{text-decoration:none;position:relative;padding:.3rem 0}
+.hd-l a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--leaf);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+@media (hover:hover){.hd-l a:hover::after{transform:scaleX(1)}}
+.htel{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.25}
+.htel b{font-family:var(--f-nu);font-weight:700;font-size:1.2rem;letter-spacing:.04em;color:var(--blue)}
+.htel small{font-size:.66rem;color:var(--mut);letter-spacing:.08em}
+.burger{width:48px;height:48px;border:0;background:none;cursor:pointer;display:grid;place-content:center;gap:6px;padding:0}
+.burger i{display:block;width:24px;height:2px;background:var(--ink);border-radius:2px}
+.burger i:nth-child(2){width:16px;justify-self:end}
+@media (max-width:1080px){.hd-l{display:none}}
+@media (max-width:640px){.htel{display:none}.logo b{font-size:1rem}.logo img{width:40px}}
+
+/* menu panel */
+.np{position:fixed;inset:0;z-index:60;visibility:hidden;pointer-events:none}
+.np.open{visibility:visible;pointer-events:auto}
+.np-bg{position:absolute;inset:0;background:var(--blueD);opacity:0;transition:opacity .4s}
+.np.open .np-bg{opacity:1}
+.np-in{position:relative;height:100%;overflow:auto;color:#fff;opacity:0;transform:translateX(24px);transition:opacity .4s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.np.open .np-in{opacity:1;transform:none}
+.np-top{height:var(--hd);display:flex;align-items:center;justify-content:space-between;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}
+.np-top b{font-family:var(--f-hd);font-weight:500;letter-spacing:.1em}
+.np-x{width:48px;height:48px;border:0;background:none;cursor:pointer;position:relative}
+.np-x::before,.np-x::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;background:#fff;transform:rotate(45deg)}
+.np-x::after{transform:rotate(-45deg)}
+.np ol{list-style:none;margin:2rem 0 0;padding:0;counter-reset:n}
+.np li{counter-increment:n;border-bottom:1px solid rgba(255,255,255,.18)}
+.np li a{display:flex;align-items:baseline;gap:1.2rem;padding:1rem 0;text-decoration:none;font-family:var(--f-hd);font-size:clamp(1.15rem,2.4vw,1.5rem);letter-spacing:.08em}
+.np li a::before{content:counter(n,decimal-leading-zero);font-family:var(--f-nu);font-weight:700;font-size:.8rem;color:var(--leaf)}
+.np-info{margin:2.4rem 0 3rem;font-size:.9rem;color:#d6e4f2}
+.np-info a{display:block;font-family:var(--f-nu);font-weight:700;font-size:1.9rem;color:#fff;text-decoration:none;letter-spacing:.04em}
+.np-info p{margin:.2rem 0}
+
+/* hero */
+.hero{padding-top:calc(var(--hd) + clamp(28px,5vw,64px));padding-bottom:clamp(40px,6vw,80px)}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,90px);align-items:center}
+.hero .k{font-family:var(--f-nu);font-weight:700;font-size:.8rem;letter-spacing:.2em;color:var(--leafD);margin:0 0 1rem}
+.h1{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.9rem,4.4vw,3.15rem);line-height:1.55;letter-spacing:.08em;margin:0}
+.h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lem) 62%)}
+.hero .s{margin:1.4rem 0 0;max-width:30em;color:var(--mut)}
+.facts{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin:1.8rem 0 0;padding:0;list-style:none;font-size:.9rem;font-weight:500}
+.facts li{display:flex;align-items:center;gap:.5rem}
+.facts svg{width:20px;height:20px;flex:none;color:var(--leafD)}
+.hs{position:relative;max-width:420px;width:100%;justify-self:center}
+.hs-line{position:absolute;inset:-14px -14px auto 14px;aspect-ratio:268/236;color:var(--leaf);pointer-events:none}
+.hs-win{position:relative;aspect-ratio:268/236;overflow:hidden;clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);background:var(--sky)}
+.hs-tr{display:flex;height:100%;will-change:transform}
+.hs-tr figure{flex:0 0 100%;margin:0;height:100%}
+.hs-tr img{width:100%;height:100%;object-fit:cover}
+.hs-cap{display:flex;align-items:center;gap:1rem;margin-top:1rem;font-size:.9rem}
+.hs-cap .n{font-family:var(--f-nu);font-weight:700;color:var(--blue);letter-spacing:.08em}
+.hs-cap .bar{flex:1;height:2px;background:var(--line);position:relative;overflow:hidden}
+.hs-cap .bar i{position:absolute;inset:0;background:var(--blue);transform-origin:left;transform:scaleX(0)}
+.hs-cap b{font-weight:700;min-width:8em;text-align:right}
+.today{background:var(--blue);color:#fff}
+.today-in{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 2.4rem;padding-block:18px}
+.today .st{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:.08em}
+.today .st i{width:10px;height:10px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 5px rgba(134,191,62,.3)}
+.today .st.off i{background:#f4c95d;box-shadow:0 0 0 5px rgba(244,201,93,.28)}
+.today .tm{font-size:.9rem;color:#d7e6f5}
+.today a{margin-left:auto;font-family:var(--f-nu);font-weight:700;font-size:1.25rem;color:#fff;text-decoration:none;letter-spacing:.04em}
+@media (max-width:860px){.hero-g{grid-template-columns:1fr}.hs{order:-1;max-width:460px}.today a{margin-left:0}}
+
+/* hours */
+.hr-g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(32px,5vw,72px);margin-top:clamp(32px,4vw,52px);align-items:start}
+.tt-w{overflow-x:auto}
+.tt{width:100%;border-collapse:collapse;text-align:center;font-size:.95rem}
+.tt th,.tt td{padding:.95rem .3rem;border-bottom:1px solid var(--line)}
+.tt thead th{font-weight:700;border-bottom:2px solid var(--ink);font-size:.92rem}
+.tt tbody th{text-align:left;font-family:var(--f-nu);font-weight:700;font-size:1rem;white-space:nowrap;padding-right:1rem}
+.tt .o,.tt .h,.tt .x{display:inline-block;width:18px;height:18px;vertical-align:middle}
+.tt .o{border-radius:50%;background:var(--blue)}
+.tt .h{border-radius:50%;background:linear-gradient(90deg,var(--blue) 50%,transparent 50%);border:2px solid var(--blue)}
+.tt .x{position:relative}
+.tt .x::before{content:"";position:absolute;left:2px;right:2px;top:50%;height:2px;background:#b7c0c9}
+.tt .td{background:var(--lem);position:relative}
+.tt thead .td::after{content:"今日";position:absolute;left:50%;top:-1.7rem;transform:translateX(-50%);font-size:.7rem;font-weight:700;color:#fff;background:var(--leafD);padding:0 .5em;line-height:1.6;letter-spacing:.1em}
+.tt-n{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin:1rem 0 0;font-size:.86rem;color:var(--mut)}
+.tt-n span{display:inline-flex;align-items:center;gap:.4rem}
+.tt-n .h{display:inline-block;width:14px;height:14px;border-radius:50%;background:linear-gradient(90deg,var(--blue) 50%,transparent 50%);border:2px solid var(--blue)}
+.tt-wrap{padding-top:1.8rem}
+.day h3{font-family:var(--f-hd);font-weight:500;font-size:1.2rem;letter-spacing:.08em;margin:0 0 .3rem}
+.day p{margin:0;font-size:.92rem;color:var(--mut)}
+.tl{position:relative;height:46px;margin:1.6rem 0 .4rem;background:var(--sky)}
+.tl b{position:absolute;top:0;bottom:0;background:var(--blue);transform-origin:left}
+.tl .now{position:absolute;top:-8px;bottom:-8px;width:2px;background:var(--leafD)}
+.tl .now::before{content:"いま";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:.68rem;font-weight:700;color:var(--leafD);white-space:nowrap}
+.tl-s{display:flex;justify-content:space-between;font-family:var(--f-nu);font-weight:700;font-size:.78rem;color:var(--mut)}
+.day .msg{margin-top:1.2rem;font-weight:700;color:var(--ink);font-size:1rem}
+.day .tel{display:block;margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid var(--line);text-decoration:none}
+.day .tel small{display:block;font-size:.8rem;color:var(--mut)}
+.day .tel b{font-family:var(--f-nu);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.4rem);color:var(--blue);letter-spacing:.03em;line-height:1.3}
+@media (max-width:900px){.hr-g{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.tt{font-size:.85rem}.tt th,.tt td{padding:.8rem .15rem}.tt tbody th{font-size:.8rem;padding-right:.4rem}.tt thead th{font-size:.8rem}.tt .o,.tt .h,.tt .x{width:15px;height:15px}}
+
+/* doctor */
+.dr{background:var(--sky)}
+.dr-g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(32px,4vw,52px)}
+.dr-ph{width:clamp(150px,18vw,196px)}
+.dr-ph img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:50%;background:#fff}
+.dr-ph p{margin:.9rem 0 0;text-align:center;font-size:.86rem;line-height:1.6}
+.dr-ph b{display:block;font-family:var(--f-hd);font-weight:500;font-size:1.25rem;letter-spacing:.14em}
+.dr q{display:block;quotes:none;font-family:var(--f-hd);font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:2.1;letter-spacing:.06em;max-width:32em}
+.dr .t{margin:1.2rem 0 0;max-width:36em;color:var(--mut)}
+.cv{list-style:none;margin:1.8rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 0;font-size:.9rem}
+.cv li{display:flex;align-items:center}
+.cv li+li::before{content:"";width:22px;height:1px;background:var(--mut);margin:0 .8rem}
+@media (max-width:640px){.dr-g{grid-template-columns:1fr}.dr-ph{margin:0 auto}.cv{flex-direction:column;gap:.5rem}.cv li+li::before{display:none}.cv li{padding-left:1rem;border-left:2px solid var(--leaf)}}
+
+/* cavity check */
+.cc-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:center;margin-top:clamp(32px,4vw,52px)}
+.tooth{max-width:300px;width:100%;margin:0 auto}
+.tooth svg{width:100%;height:auto;overflow:visible}
+.tooth .dk{opacity:0;transition:opacity .5s}
+.tooth[data-s="1"] .d1,.tooth[data-s="2"] .d2,.tooth[data-s="3"] .d3,.tooth[data-s="4"] .d4{opacity:1}
+.tooth .lbl{font-family:var(--f-tx);font-size:10px;fill:var(--mut)}
+.cc-s{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid var(--ink)}
+.cc-s button{border:0;background:none;cursor:pointer;padding:.8rem .2rem;font-family:var(--f-nu);font-weight:700;font-size:1.25rem;color:var(--mut);position:relative;letter-spacing:.06em}
+.cc-s button small{display:block;font-family:var(--f-tx);font-weight:500;font-size:.72rem;letter-spacing:.08em}
+.cc-s button::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--decay);transform:scaleX(0);transition:transform .35s}
+.cc-s button[aria-pressed="true"]{color:var(--ink)}
+.cc-s button[aria-pressed="true"]::after{transform:scaleX(1)}
+.cc-b{min-height:12.5em;padding-top:1.4rem}
+.cc-b h3{font-family:var(--f-hd);font-weight:500;font-size:1.35rem;letter-spacing:.08em;margin:0}
+.cc-b .sy{display:inline-block;margin:.6rem 0 0;font-size:.86rem;font-weight:700;color:var(--decay);border-bottom:2px solid var(--lem)}
+.cc-b p{margin:.8rem 0 0;color:var(--mut)}
+.cc-n{margin:1.2rem 0 0;font-size:.92rem;padding:1rem 1.2rem;background:var(--lem)}
+@media (max-width:860px){.cc-g{grid-template-columns:1fr}.tooth{max-width:220px}}
+
+/* pmtc */
+.pm{background:linear-gradient(var(--bg),var(--bg)) padding-box}
+.pm-l{list-style:none;margin:clamp(36px,5vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.pm-l::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:var(--line)}
+.pm-ln{position:absolute;left:0;right:0;top:27px;height:2px;background:var(--leaf);transform-origin:left;transform:scaleX(0)}
+.no-g .pm-ln,.nojs .pm-ln{transform:none}
+.pm-l li{position:relative;padding-right:clamp(12px,2vw,28px)}
+.pm-l .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--blue);font-family:var(--f-nu);font-weight:700;color:var(--blue);font-size:1.1rem;position:relative}
+.pm-l h3{font-family:var(--f-hd);font-weight:500;font-size:1.08rem;letter-spacing:.06em;margin:1rem 0 .4rem}
+.pm-l p{margin:0;font-size:.86rem;color:var(--mut);line-height:1.85}
+@media (max-width:860px){
+  .pm-l{grid-template-columns:1fr;gap:0}
+  .pm-l::before,.pm-ln{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .pm-ln{transform-origin:top;transform:scaleY(0)}
+  .pm-l li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 1.2rem;padding:0 0 1.6rem}
+  .pm-l li h3{margin-top:.7rem}
+  .pm-l li p{grid-column:2}
+}
+
+/* menu */
+.mn{background:var(--lem)}
+.mn-l{list-style:none;margin:clamp(32px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,56px);counter-reset:m}
+.mn-l li{counter-increment:m;padding:1.4rem 0;border-top:1.5px solid var(--ink)}
+.mn-l h3{display:flex;align-items:baseline;gap:.8rem;font-family:var(--f-hd);font-weight:500;font-size:1.15rem;letter-spacing:.06em;margin:0 0 .5rem}
+.mn-l h3::before{content:counter(m,decimal-leading-zero);font-family:var(--f-nu);font-weight:700;font-size:.85rem;color:var(--leafD)}
+.mn-l p{margin:0;font-size:.88rem;color:#4d5864;line-height:1.85}
+.mn-x{margin:1.6rem 0 0;font-weight:700}
+@media (max-width:960px){.mn-l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.mn-l{grid-template-columns:1fr}}
+
+/* features */
+.ft-l{list-style:none;margin:clamp(32px,4vw,52px) 0 0;padding:0}
+.ft-l li{display:grid;grid-template-columns:5rem minmax(0,1fr) clamp(180px,24vw,268px);gap:clamp(18px,3vw,44px);align-items:center;padding:clamp(22px,3vw,34px) 0;border-bottom:1px solid var(--line)}
+.ft-l li:first-child{border-top:1px solid var(--line)}
+.ft-l .n{font-family:var(--f-nu);font-weight:700;font-size:2.4rem;color:var(--blue);line-height:1}
+.ft-l h3{font-family:var(--f-hd);font-weight:500;font-size:1.3rem;letter-spacing:.06em;margin:0 0 .5rem}
+.ft-l p{margin:0;color:var(--mut);font-size:.94rem;max-width:34em}
+.ft-l .big{display:inline-block;margin:.7rem 0 0;font-size:.86rem;font-weight:700}
+.ft-l .big b{font-family:var(--f-nu);font-size:1.6rem;color:var(--leafD);margin:0 .15em}
+.ft-l img{width:100%;aspect-ratio:268/196;object-fit:cover}
+@media (max-width:760px){.ft-l li{grid-template-columns:3.2rem minmax(0,1fr)}.ft-l .n{font-size:1.8rem;align-self:start}.ft-l .ph{grid-column:2;max-width:268px}}
+
+/* tour */
+.tour{background:var(--sky)}
+.tr-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem}
+.tr-nav{display:flex;gap:8px}
+.tr-nav button{width:52px;height:52px;border:1.5px solid var(--blue);background:none;color:var(--blue);cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s}
+.tr-nav button:disabled{opacity:.3;cursor:default}
+@media (hover:hover){.tr-nav button:not(:disabled):hover{background:var(--blue);color:#fff}}
+.tr-nav svg{width:18px;height:18px}
+.tr-s{display:flex;gap:clamp(16px,2.4vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;margin-top:clamp(28px,4vw,44px);padding-bottom:18px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent;overscroll-behavior-x:contain}
+.tr-s figure{flex:0 0 clamp(230px,26vw,268px);margin:0;scroll-snap-align:start;min-width:0}
+.tr-s img{width:100%;aspect-ratio:268/196;object-fit:cover}
+.tr-s figcaption{padding-top:.9rem;font-size:.86rem;color:var(--mut);line-height:1.8}
+.tr-s figcaption b{display:block;font-family:var(--f-hd);font-weight:500;font-size:1.05rem;color:var(--ink);letter-spacing:.06em;margin-bottom:.2rem}
+.tr-s .gp{flex:0 0 1px}
+
+/* standards */
+.sd{padding-block:clamp(48px,6vw,72px);border-bottom:1px solid var(--line)}
+.sd-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.sd h2{font-family:var(--f-hd);font-weight:500;font-size:1.3rem;letter-spacing:.08em;margin:0}
+.sd p{margin:.6rem 0 0;font-size:.88rem;color:var(--mut)}
+.sd ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.sd li{counter-increment:s;display:flex;gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--line);font-weight:500}
+.sd li::before{content:counter(s);font-family:var(--f-nu);font-weight:700;color:var(--blue);width:1.2em}
+@media (max-width:760px){.sd-g{grid-template-columns:1fr}}
+
+/* access */
+.ac-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);margin-top:clamp(32px,4vw,52px);align-items:start}
+.ac-ph{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:end;margin-bottom:1.8rem}
+.ac-ph figure{margin:0}
+.ac-ph img{width:100%}
+.ac-ph figcaption{font-size:.8rem;color:var(--mut);margin-top:.4rem}
+.info{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);border-top:1.5px solid var(--ink)}
+.info dt,.info dd{margin:0;padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.info dt{color:var(--blue);font-weight:700}
+.info dd small{display:block;font-size:.8rem;color:var(--mut);line-height:1.7}
+.gmap{aspect-ratio:4/3;background:var(--sky)}
+.gmap iframe{width:100%;height:100%;border:0;display:block}
+.ac-r .btn{margin-top:1.4rem}
+@media (max-width:900px){.ac-g{grid-template-columns:1fr}}
+
+.fo{background:var(--blueD);color:#cbdcee;padding-block:56px calc(36px + env(safe-area-inset-bottom,0px));font-size:.86rem}
+.fo-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
+.fo b{font-family:var(--f-hd);font-weight:500;font-size:1.3rem;color:#fff;letter-spacing:.1em}
+.fo p{margin:.3rem 0 0}
+.fo .dis{flex-basis:100%;margin:1.2rem 0 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.16);font-size:.78rem;line-height:1.9;color:#a9c0d8}
+
+.js [data-rv]{opacity:0}
+@media (prefers-reduced-motion:reduce){.js [data-rv]{opacity:1}}
+@media (max-width:380px){.h2{font-size:1.4rem;letter-spacing:.05em}.h1{font-size:1.7rem;letter-spacing:.05em}.logo small{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#top" aria-label="湯原歯科クリニック トップへ"><img src="img/logo.webp" width="152" height="134" alt=""><span><small>医療法人社団 健雄会</small><b>湯原歯科クリニック</b></span></a>
+    <nav class="hd-l" aria-label="ページ内"><a href="#hours">診療時間</a><a href="#doctor">院長あいさつ</a><a href="#menu">診療メニュー</a><a href="#feature">医院の特徴</a><a href="#tour">院内紹介</a><a href="#access">アクセス</a></nav>
+    <a class="htel" href="tel:0429214185"><b>04-2921-4185</b><small>木・日・祝 休診／駐車場5台</small></a>
+    <button class="burger" id="burger" aria-label="メニュー" aria-controls="np" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="np" id="np" role="dialog" aria-modal="true" aria-label="メニュー">
+  <div class="np-bg"></div>
+  <div class="np-in">
+    <div class="np-top"><b>湯原歯科クリニック</b><button class="np-x" id="npX" aria-label="閉じる"></button></div>
+    <div class="wrap">
+      <ol>
+        <li><a href="#hours">診療時間</a></li>
+        <li><a href="#doctor">院長あいさつ</a></li>
+        <li><a href="#check">虫歯チェック</a></li>
+        <li><a href="#care">クリーニングの流れ</a></li>
+        <li><a href="#menu">診療メニュー</a></li>
+        <li><a href="#feature">医院の特徴</a></li>
+        <li><a href="#tour">院内・設備紹介</a></li>
+        <li><a href="#access">アクセス</a></li>
+      </ol>
+      <div class="np-info">
+        <p>ご予約・お問い合わせ</p>
+        <a href="tel:0429214185">04-2921-4185</a>
+        <p>休診日：木曜・日曜・祝日</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-g">
+    <div>
+      <p class="k">Yuhara Dental Clinic</p>
+      <h1 class="h1" id="h1" data-split><span class="w">なるべく抜かない、</span><br><span class="w">削らない治療で、</span><br><span class="w"><em>生涯ご自身の歯</em>で。</span></h1>
+      <p class="s">お子様からお年寄りまで、皆様に通っていただける歯医者を目指しています。わかりやすい説明と、ていねいな対応を心がけています。</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 18v2M17 18v2M3 12h18"/></svg>駐車場5台</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="4.5" r="1.6"/><path d="M10 7v6h5l2 5M10 10h4"/><path d="M8 11.5a5 5 0 1 0 6.5 6"/></svg>車いす・ベビーカーOK</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>訪問歯科</li>
+      </ul>
+    </div>
+    <div class="hs" id="hs" aria-label="医院の写真">
+      <svg class="hs-line" viewBox="0 0 268 236" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,40 134,0 268,40 268,236" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+      <div class="hs-win">
+        <div class="hs-tr" id="hsT">
+          <figure data-c="受付"><img src="img/rec.webp" width="268" height="196" alt="木のカウンターの受付" fetchpriority="high"></figure>
+          <figure data-c="待合室"><img src="img/wait.webp" width="268" height="196" alt="ソファのある待合室"></figure>
+          <figure data-c="診療室"><img src="img/room.webp" width="268" height="196" alt="診療台が並ぶ診療室"></figure>
+          <figure data-c="パウダースペース"><img src="img/powder.webp" width="268" height="196" alt="鏡と洗面台のパウダースペース"></figure>
+          <figure data-c="バリアフリーの入口"><img src="img/bf.webp" width="268" height="196" alt="段差のない入口のスロープ"></figure>
+        </div>
+      </div>
+      <div class="hs-cap" aria-hidden="true"><span class="n"><span id="hsN">01</span> / 05</span><span class="bar"><i id="hsB"></i></span><b id="hsC">受付</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="today" aria-live="polite">
+  <div class="wrap today-in">
+    <span class="st" id="st"><i></i><span>診療時間 9:00〜13:00／15:00〜19:00</span></span>
+    <span class="tm" id="stT">木曜・日曜・祝日は休診です</span>
+    <a href="tel:0429214185">TEL 04-2921-4185</a>
+  </div>
+</div>
+
+<section class="sec" id="hours" aria-labelledby="hrH">
+  <div class="wrap">
+    <p class="lab">Hours <span>診療時間</span></p>
+    <h2 class="h2" id="hrH" data-split><span class="w">土曜も、</span><span class="w">夕方まで診療しています。</span></h2>
+    <div class="hr-g">
+      <div class="tt-wrap" data-rv>
+        <div class="tt-w">
+          <table class="tt" id="tt">
+            <caption class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">診療時間の表</caption>
+            <thead><tr><th scope="col">診療時間</th><th scope="col" data-d="1">月</th><th scope="col" data-d="2">火</th><th scope="col" data-d="3">水</th><th scope="col" data-d="4">木</th><th scope="col" data-d="5">金</th><th scope="col" data-d="6">土</th><th scope="col" data-d="0">日・祝</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">9:00<span class="w">〜13:00</span></th><td data-d="1"><i class="o" aria-label="診療"></i></td><td data-d="2"><i class="o" aria-label="診療"></i></td><td data-d="3"><i class="o" aria-label="診療"></i></td><td data-d="4"><i class="x" aria-label="休診"></i></td><td data-d="5"><i class="o" aria-label="診療"></i></td><td data-d="6"><i class="o" aria-label="診療"></i></td><td data-d="0"><i class="x" aria-label="休診"></i></td></tr>
+              <tr><th scope="row">15:00<span class="w">〜19:00</span></th><td data-d="1"><i class="o" aria-label="診療"></i></td><td data-d="2"><i class="o" aria-label="診療"></i></td><td data-d="3"><i class="o" aria-label="診療"></i></td><td data-d="4"><i class="x" aria-label="休診"></i></td><td data-d="5"><i class="o" aria-label="診療"></i></td><td data-d="6"><i class="h" aria-label="15時から17時まで"></i></td><td data-d="0"><i class="x" aria-label="休診"></i></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tt-n"><span><i class="h"></i>土曜の午後は 15:00〜17:00</span><span>休診日：木曜・日曜・祝日</span></p>
+      </div>
+      <div class="day" data-rv>
+        <h3 id="dyH">今日の診療</h3>
+        <p id="dyP">9:00〜13:00／15:00〜19:00</p>
+        <div class="tl" id="tl" aria-hidden="true"></div>
+        <div class="tl-s" aria-hidden="true"><span>8:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div>
+        <p class="msg" id="dyM">お電話でご予約ください。</p>
+        <a class="tel" href="tel:0429214185"><small>ご予約・お問い合わせ</small><b>04-2921-4185</b></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dr" id="doctor" aria-labelledby="drH">
+  <div class="wrap">
+    <p class="lab">Greeting <span>院長あいさつ</span></p>
+    <h2 class="h2" id="drH" data-split><span class="w">思いやりの心を、</span><span class="w">大切にしています。</span></h2>
+    <div class="dr-g">
+      <div class="dr-ph" data-rv><img src="img/dr.webp" width="196" height="200" alt="白衣の湯原院長" loading="lazy"><p>院長<b>湯原 健司</b></p></div>
+      <div data-rv>
+        <q>わかりやすい説明とていねいな対応を心がけ、思いやりの心を大切にしながら診療に取り組んでまいります。</q>
+        <p class="t">皆様に歯を守る大切さをお伝えし、生涯ご自身の歯でお食事ができるよう、なるべく抜かない・削らない治療で、お口の健康を守っていただきたいと考えています。</p>
+        <ul class="cv"><li>明海大学 歯学部 卒業</li><li>明海大学病院 勤務</li><li>埼玉県の歯科医院 勤務</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="check" aria-labelledby="ccH">
+  <div class="wrap">
+    <p class="lab">Check <span>虫歯かな？と思ったら</span></p>
+    <h2 class="h2" id="ccH" data-split><span class="w">痛くなる前に、</span><span class="w">一度ご相談ください。</span></h2>
+    <p class="lead">「痛くないから、まだ大丈夫」と思いがちですが、痛みを感じるまで放っておくと、神経を取ったり、歯を抜くことになってしまいます。虫歯の進み方を、4つの段階で見てみましょう。</p>
+    <div class="cc-g">
+      <div class="tooth" id="tooth" data-s="1" data-rv>
+        <svg viewBox="0 0 220 280" role="img" aria-label="歯の断面図">
+          <path d="M50 50 C50 26 80 18 110 26 C140 18 170 26 170 50 C172 90 166 120 160 140 L150 240 C148 256 132 258 128 242 L114 170 C112 162 108 162 106 170 L92 242 C88 258 72 256 70 240 L60 140 C54 120 48 90 50 50Z" fill="var(--tooth)" stroke="var(--ink)" stroke-width="2"/>
+          <path d="M50 50 C50 26 80 18 110 26 C140 18 170 26 170 50 C172 90 166 120 160 135 L146 132 C152 110 156 86 155 56 C154 42 134 38 110 44 C86 38 66 42 65 56 C64 86 68 110 74 132 L60 135 C54 120 48 90 50 50Z" fill="#fdfdfb"/>
+          <path d="M98 80 C98 66 122 66 122 80 L124 130 L118 210 C117 220 113 220 112 210 L110 160 L108 210 C107 220 103 220 102 210 L96 130Z" fill="var(--pulp)"/>
+          <path d="M50 50 C50 26 80 18 110 26 C140 18 170 26 170 50 C172 90 166 120 160 140 L150 240 C148 256 132 258 128 242 L114 170 C112 162 108 162 106 170 L92 242 C88 258 72 256 70 240 L60 140 C54 120 48 90 50 50Z" fill="none" stroke="var(--ink)" stroke-width="2"/>
+          <ellipse class="dk d1" cx="110" cy="33" rx="9" ry="6" fill="var(--decay)"/>
+          <path class="dk d2" d="M96 30 C102 24 118 24 124 30 C128 42 124 58 110 62 C96 58 92 42 96 30Z" fill="var(--decay)"/>
+          <path class="dk d3" d="M92 30 C100 22 120 22 128 30 C134 48 126 76 110 84 C94 76 86 48 92 30Z" fill="var(--decay)"/>
+          <g class="dk d4"><path d="M36 0 L184 0 L184 74 L162 84 L146 70 L128 92 L110 76 L92 96 L74 74 L58 88 L36 74Z" fill="var(--bg)"/><path d="M52 80 L58 88 L74 74 L92 96 L110 76 L128 92 L146 70 L162 84 L168 80" fill="none" stroke="var(--decay)" stroke-width="9" stroke-linejoin="round"/><path d="M100 96 L120 96 L118 140 L102 140Z" fill="var(--decay)" opacity=".55"/></g>
+          <text class="lbl" x="178" y="46">エナメル質</text><line x1="160" y1="44" x2="176" y2="44" stroke="var(--mut)"/>
+          <text class="lbl" x="178" y="112">象牙質</text><line x1="146" y1="110" x2="176" y2="110" stroke="var(--mut)"/>
+          <text class="lbl" x="2" y="176">神経</text><line x1="24" y1="174" x2="100" y2="174" stroke="var(--mut)"/>
+        </svg>
+      </div>
+      <div data-rv>
+        <div class="cc-s" id="ccS" role="group" aria-label="虫歯の段階">
+          <button type="button" aria-pressed="true" data-s="1">C1<small>軽度</small></button>
+          <button type="button" aria-pressed="false" data-s="2">C2<small>中度</small></button>
+          <button type="button" aria-pressed="false" data-s="3">C3<small>重度</small></button>
+          <button type="button" aria-pressed="false" data-s="4">C4<small>最重度</small></button>
+        </div>
+        <div class="cc-b" id="ccB" aria-live="polite">
+          <h3>エナメル質の虫歯</h3>
+          <span class="sy">痛みはありません</span>
+          <p>歯の表面のエナメル質が虫歯に侵されています。痛みはありませんが、歯に穴や、茶色・黒ずみができている状態です。</p>
+        </div>
+        <p class="cc-n">症状がなくても、気になるところがあればご相談ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pm" id="care" aria-labelledby="pmH" style="padding-top:0">
+  <div class="wrap">
+    <p class="lab">PMTC <span>専門的なクリーニング</span></p>
+    <h2 class="h2" id="pmH" data-split><span class="w">歯ブラシで</span><span class="w">取れない汚れを、</span><span class="w">5つの手順で。</span></h2>
+    <p class="lead">プラークや歯石を取り除いて、虫歯と歯周病を防ぎます。治療した歯は虫歯になりやすいので、定期的なクリーニングが再発の予防につながります。</p>
+    <ol class="pm-l" id="pmL">
+      <li data-rv><span class="n">01</span><h3>染め出し</h3><p>染め出し検査で、お口の中の状態をご説明し、治療の方針をご相談します。</p></li>
+      <li data-rv><span class="n">02</span><h3>歯石の除去</h3><p>専用の器具で、歯石をしっかり取り除きます。</p></li>
+      <li data-rv><span class="n">03</span><h3>研磨</h3><p>フッ化物入りの研磨ペーストで、歯を1本ずつていねいに磨きます。</p></li>
+      <li data-rv><span class="n">04</span><h3>フッ素塗布</h3><p>仕上げにフッ素配合のジェルで、虫歯になりにくい歯に。</p></li>
+      <li data-rv><span class="n">05</span><h3>ホームケアのアドバイス</h3><p>検査の結果をもとに、虫歯を防ぐ毎日のケアをお話しします。</p></li>
+      <i class="pm-ln" id="pmLn" aria-hidden="true"></i>
+    </ol>
+  </div>
+</section>
+
+<section class="sec mn" id="menu" aria-labelledby="mnH">
+  <div class="wrap">
+    <p class="lab">Treatment <span>診療メニュー</span></p>
+    <h2 class="h2" id="mnH" data-split><span class="w">お子様の歯から、</span><span class="w">入れ歯や訪問診療まで。</span></h2>
+    <ul class="mn-l" id="mnL">
+      <li data-rv><h3>一般歯科・予防歯科</h3><p>虫歯や、歯が欠けたときの治療。急ぎでなければ、まずお口のお掃除をしてから、できるだけ抜かない・削らない治療で歯を残します。</p></li>
+      <li data-rv><h3>小児歯科</h3><p>フッ素や、奥歯の溝を埋めるシーラントで、乳歯のうちから虫歯を予防。小さなうちから定期健診を。</p></li>
+      <li data-rv><h3>歯周病</h3><p>成人の約8割がかかっている（予備軍を含む）といわれる感染症です。正しい歯みがきと定期検診で防ぎます。</p></li>
+      <li data-rv><h3>審美歯科</h3><p>セラミックなど、アレルギーをできるだけ抑えたかぶせもので、見た目にも美しい口元に。</p></li>
+      <li data-rv><h3>ホワイトニング</h3><p>歯を削らずに、薬剤で内側から白くします。まずカウンセリングで、ご希望をうかがいます。</p></li>
+      <li data-rv><h3>義歯（入れ歯）</h3><p>丈夫で薄い金属床義歯や、金属を使わず目立ちにくいノンクラスプデンチャーなど、合う入れ歯をご提案します。</p></li>
+      <li data-rv><h3>矯正歯科</h3><p>歯並びは、虫歯や歯周病、お子様の成長にも関わります。ご相談だけでも承ります。</p></li>
+      <li data-rv><h3>歯科口腔外科</h3><p>口内炎、顎関節症、親知らずの抜歯など、お口とそのまわりのトラブル全般を診ます。</p></li>
+      <li data-rv><h3>訪問歯科</h3><p>通院がむずかしい方のご自宅へうかがい、診療やケアを行います。くわしくはお電話で。</p></li>
+    </ul>
+    <p class="mn-x">そのほか、インプラント治療も行っています。くわしくはお問い合わせください。</p>
+  </div>
+</section>
+
+<section class="sec" id="feature" aria-labelledby="ftH">
+  <div class="wrap">
+    <p class="lab">Feature <span>医院の特徴</span></p>
+    <h2 class="h2" id="ftH" data-split><span class="w">できるだけ痛くなく、</span><span class="w">わかりやすく。</span></h2>
+    <ol class="ft-l">
+      <li data-rv><span class="n">01</span><div><h3>デジタルレントゲン</h3><p>画像が鮮明で、より正確な診断ができます。撮ってすぐに確認できるので、診療時間の短縮にも。</p><span class="big">放射線の量は従来の<b>1/4〜1/10</b>ほど</span></div><div class="ph"><img src="img/xray.webp" width="268" height="196" alt="デジタルレントゲンの撮影装置" loading="lazy"></div></li>
+      <li data-rv><span class="n">02</span><div><h3>説明用モニター</h3><p>レントゲン画像やお口の中の写真、説明用のアニメーションを見ながら、納得がいくまでご説明します。</p></div><div class="ph"><img src="img/monitor.webp" width="268" height="196" alt="診療台の横の説明用モニター" loading="lazy"></div></li>
+      <li data-rv><span class="n">03</span><div><h3>できるだけ痛くない治療</h3><p>電動麻酔器で、一定の速さと圧で注射をするので、手ブレによる痛みを抑えられます。針も、一般的な注射器より細いものを使っています。</p></div><div class="ph"><img src="img/anest.webp" width="268" height="196" alt="電動麻酔器" loading="lazy"></div></li>
+      <li data-rv><span class="n">04</span><div><h3>バリアフリー</h3><p>院内はすべてバリアフリーです。車いすに乗ったまま治療を受けられ、小さなお子様はベビーカーのままお入りいただけます。</p></div><div class="ph"><img src="img/bf.webp" width="268" height="196" alt="段差のない入口のスロープ" loading="lazy"></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec tour" id="tour" aria-labelledby="trH">
+  <div class="wrap">
+    <div class="tr-h">
+      <div>
+        <p class="lab">Tour <span>院内・設備紹介</span></p>
+        <h2 class="h2" id="trH" data-split><span class="w">広く、</span><span class="w">落ち着いた院内です。</span></h2>
+      </div>
+      <div class="tr-nav"><button type="button" id="trP" aria-label="前の写真"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="trN" aria-label="次の写真"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-right:0">
+    <div class="tr-s" id="trS" tabindex="0" aria-label="院内の写真（横にスクロールできます）">
+      <figure><img src="img/rec.webp" width="268" height="196" alt="受付" loading="lazy"><figcaption><b>受付</b>スタッフが笑顔でお出迎えします。</figcaption></figure>
+      <figure><img src="img/goods.webp" width="268" height="196" alt="歯ブラシなどが並ぶ棚" loading="lazy"><figcaption><b>歯科用グッズ</b>受付で販売しています。お気軽にご相談ください。</figcaption></figure>
+      <figure><img src="img/wait.webp" width="268" height="196" alt="待合室" loading="lazy"><figcaption><b>待合室</b>落ち着いた雰囲気で、待ち時間も快適に。</figcaption></figure>
+      <figure><img src="img/room.webp" width="268" height="196" alt="診療室" loading="lazy"><figcaption><b>診療室</b>圧迫感のないよう、スペースを広くとっています。</figcaption></figure>
+      <figure><img src="img/powder.webp" width="268" height="196" alt="パウダースペース" loading="lazy"><figcaption><b>パウダースペース</b>診療前の歯みがきや、診療後の身だしなみ、お化粧直しに。</figcaption></figure>
+      <figure><img src="img/film.webp" width="268" height="196" alt="歯のレントゲン画像" loading="lazy"><figcaption><b>レントゲン室</b>デジタルレントゲンで、被ばく量も少なく撮影できます。</figcaption></figure>
+      <figure><img src="img/steril.webp" width="268" height="196" alt="高圧蒸気滅菌器" loading="lazy"><figcaption><b>高圧蒸気滅菌器</b>治療器具を高圧の蒸気で滅菌します。</figcaption></figure>
+      <figure><img src="img/air.webp" width="268" height="196" alt="空気清浄器" loading="lazy"><figcaption><b>空気清浄器</b>院内に空気清浄器を置いています。</figcaption></figure>
+      <figure><img src="img/agar.webp" width="268" height="196" alt="寒天コンディショナー" loading="lazy"><figcaption><b>寒天コンディショナー</b>歯型をとる材料を、ちょうどよい状態に保温します。</figcaption></figure>
+      <figure><img src="img/mouth.webp" width="268" height="196" alt="マウスピース作製器" loading="lazy"><figcaption><b>マウスピース作製器</b>ホワイトニングやスポーツ用マウスガード、顎関節症の治療に使うマウスピースを作ります。</figcaption></figure>
+      <span class="gp" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<section class="sd" aria-labelledby="sdH">
+  <div class="wrap sd-g">
+    <div><h2 id="sdH">施設基準について</h2><p>保険診療について、厚生労働大臣が定めた基準に適合している旨を届け出ています。</p></div>
+    <ol data-rv><li>在宅療養支援歯科診療所2</li><li>CAD/CAM冠</li><li>クラウン・ブリッジ維持管理料</li></ol>
+  </div>
+</section>
+
+<section class="sec" id="access" aria-labelledby="acH">
+  <div class="wrap">
+    <p class="lab">Access <span>アクセス</span></p>
+    <h2 class="h2" id="acH" data-split><span class="w">ピンクの看板が</span><span class="w">目印です。</span></h2>
+    <div class="ac-g">
+      <div data-rv>
+        <div class="ac-ph">
+          <figure><img src="img/ext.webp" width="300" height="133" alt="湯原歯科クリニックの外観と駐車場" loading="lazy"><figcaption>医院の外観</figcaption></figure>
+          <figure><img src="img/sign.webp" width="206" height="342" alt="「湯原歯科」と縦に書かれた看板" loading="lazy"><figcaption>この看板が目印</figcaption></figure>
+        </div>
+        <dl class="info">
+          <dt>住所</dt><dd>〒359-1106<br>埼玉県所沢市東狭山ヶ丘6-2775-3</dd>
+          <dt>電話</dt><dd><a href="tel:0429214185">04-2921-4185</a></dd>
+          <dt>診療時間</dt><dd>9:00〜13:00／15:00〜19:00<small>土曜の午後は15:00〜17:00</small></dd>
+          <dt>休診日</dt><dd>木曜・日曜・祝日</dd>
+          <dt>駐車場</dt><dd>5台</dd>
+          <dt>電車</dt><dd>西武池袋線「狭山ヶ丘駅」から徒歩20分</dd>
+        </dl>
+      </div>
+      <div class="ac-r" data-rv>
+        <div class="gmap" id="gmap" data-src="https://maps.google.com/maps?q=%E6%89%80%E6%B2%A2%E5%B8%82%E6%9D%B1%E7%8B%AD%E5%B1%B1%E3%83%B6%E4%B8%986-2775-3&z=16&output=embed"></div>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E5%8E%9F%E6%AD%AF%E7%A7%91%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF+%E6%89%80%E6%B2%A2%E5%B8%82%E6%9D%B1%E7%8B%AD%E5%B1%B1%E3%83%B6%E4%B8%986-2775-3" target="_blank" rel="noopener">Googleマップで開く</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="fo">
+  <div class="wrap fo-in">
+    <div><b>湯原歯科クリニック</b><p>埼玉県所沢市東狭山ヶ丘6-2775-3　<span class="w">TEL 04-2921-4185</span></p></div>
+    <p>休診日：木曜・日曜・祝日</p>
+    <p class="dis">このページは、湯原歯科クリニックの公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。医院とは関係のない第三者が作りました。診療時間などは変わっている場合があります。くわしくはお電話でご確認ください。</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var G = window.gsap, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, MOB = matchMedia("(max-width:760px)").matches;
+  var $ = function(s, r){ return (r || document).querySelector(s); }, $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
+  var hd = $("#hd"), lenis = null;
+  if (!G || reduce) document.documentElement.classList.add("no-g");
+
+  if (G && window.Lenis && !reduce){
+    lenis = new Lenis({lerp: .14, smoothWheel: true});
+    var lastDir = 0;
+    addEventListener("wheel", function(e){
+      var d = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (d && lastDir && d !== lastDir) lenis.targetScroll = lenis.animatedScroll + (lenis.velocity || 0) * 2;
+      if (d) lastDir = d;
+    }, {passive: true, capture: true});
+    lenis.on("scroll", tick);
+    G.ticker.add(function(t){ lenis.raf(t * 1000); });
+    G.ticker.lagSmoothing(0);
+  }
+  addEventListener("scroll", tick, {passive: true});
+  addEventListener("resize", tick);
+
+  /* menu */
+  var np = $("#np"), burger = $("#burger");
+  function openMenu(){ np.classList.add("open"); burger.setAttribute("aria-expanded", "true"); if (lenis) lenis.stop(); document.documentElement.style.overflow = "hidden"; setTimeout(function(){ $("#npX").focus(); }, 60); }
+  function closeMenu(){ if (!np.classList.contains("open")) return; np.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); if (lenis) lenis.start(); document.documentElement.style.overflow = ""; burger.focus({preventScroll: true}); }
+  burger.addEventListener("click", openMenu);
+  $("#npX").addEventListener("click", closeMenu);
+  addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href"), el = id.length > 1 && id !== "#top" ? $(id) : null;
+      if (id !== "#top" && !el) return;
+      e.preventDefault();
+      var wasOpen = np.classList.contains("open"); closeMenu();
+      var off = -hd.offsetHeight + 1;
+      setTimeout(function(){
+        if (lenis) lenis.scrollTo(el || 0, {offset: el ? off : 0, duration: 1.2});
+        else scrollTo({top: el ? el.getBoundingClientRect().top + scrollY + off : 0, behavior: reduce ? "auto" : "smooth"});
+      }, wasOpen ? 350 : 0);
+    });
+  });
+
+  /* letters */
+  $$("[data-split]").forEach(function(h){
+    var label = h.textContent;
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var f = document.createDocumentFragment();
+          c.textContent.split("").forEach(function(ch){ var s = document.createElement("span"); s.className = "ch"; s.setAttribute("aria-hidden", "true"); s.textContent = ch; f.appendChild(s); });
+          n.replaceChild(f, c);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    })(h);
+    h.setAttribute("aria-label", label);
+  });
+
+  /* schedule: Mon-Wed, Fri 9-13 / 15-19, Sat 9-13 / 15-17, closed Thu, Sun, holidays */
+  var SCH = {1: [[540, 780], [900, 1140]], 2: [[540, 780], [900, 1140]], 3: [[540, 780], [900, 1140]], 5: [[540, 780], [900, 1140]], 6: [[540, 780], [900, 1020]]};
+  var DN = ["日", "月", "火", "水", "木", "金", "土"];
+  function hm(m){ return Math.floor(m / 60) + ":" + ("0" + m % 60).slice(-2); }
+  function span(d){ var s = SCH[d]; return s ? s.map(function(x){ return hm(x[0]) + "〜" + hm(x[1]); }).join("／") : ""; }
+  (function(){
+    var now = new Date(), w = now.getDay(), m = now.getHours() * 60 + now.getMinutes(), s = SCH[w] || [];
+    $$('#tt [data-d="' + w + '"]').forEach(function(c){ c.classList.add("td"); });
+    var cur = null, later = null;
+    s.forEach(function(x){ if (m >= x[0] && m < x[1]) cur = x; else if (!later && m < x[0]) later = x; });
+    var nd = w, k = 0; do { nd = (nd + 1) % 7; k++; } while (!SCH[nd] && k < 7);
+    var nextTxt = (k === 1 ? "明日（" + DN[nd] + "）" : DN[nd] + "曜日") + "は " + hm(SCH[nd][0][0]) + " から診療します。";
+    var stS = $("#st span"), stT = $("#stT"), msg;
+    if (cur){ stS.textContent = "ただいま診療中です（" + hm(cur[1]) + "まで）"; msg = "ただいま診療時間内です。お電話でご予約ください。"; }
+    else { $("#st").classList.add("off"); if (later){ stS.textContent = "本日は " + hm(later[0]) + " から診療します"; msg = "本日は " + hm(later[0]) + " から診療します。"; } else if (s.length){ stS.textContent = "本日の診療は終了しました"; msg = "本日の診療は終了しました。" + nextTxt; } else { stS.textContent = "本日（" + DN[w] + "曜）は休診日です"; msg = "本日は休診日です。" + nextTxt; } }
+    stT.textContent = s.length ? "本日 " + span(w) + "　祝日は休診です" : "次の診療：" + DN[nd] + "曜 " + span(nd);
+    $("#dyH").textContent = "今日（" + DN[w] + "曜）の診療";
+    $("#dyP").textContent = s.length ? span(w) : "休診日です";
+    $("#dyM").textContent = msg;
+    var tl = $("#tl"), A = 480, B = 1200;
+    s.forEach(function(x){ var b = document.createElement("b"); b.style.left = ((x[0] - A) / (B - A) * 100) + "%"; b.style.width = ((x[1] - x[0]) / (B - A) * 100) + "%"; tl.appendChild(b); });
+    if (m > A && m < B){ var n = document.createElement("i"); n.className = "now"; n.style.left = ((m - A) / (B - A) * 100) + "%"; tl.appendChild(n); }
+  })();
+
+  /* cavity stages */
+  (function(){
+    var T = {
+      1: ["エナメル質の虫歯", "痛みはありません", "歯の表面のエナメル質が虫歯に侵されています。痛みはありませんが、歯に穴や、茶色・黒ずみができている状態です。"],
+      2: ["象牙質まで進んだ虫歯", "冷たいものがしみる", "エナメル質の下の象牙質まで虫歯が進んでいます。冷たいものがしみたり、痛みなどの自覚症状が出てきます。"],
+      3: ["神経に達した虫歯", "温かいものもしみる・ズキズキ痛む", "歯の神経（歯髄）まで虫歯が達した状態です。温かいものがしみるようになったり、ズキズキとした激しい痛みを感じます。"],
+      4: ["末期の虫歯", "根だけが残り、グラグラする", "歯のほとんどがくずれて、根だけが残った状態です。歯全体が虫歯に侵され、根の先や周りにも影響が出てきます。"]
+    };
+    var bs = $$("#ccS button"), box = $("#ccB"), tooth = $("#tooth");
+    bs.forEach(function(b){ b.addEventListener("click", function(){
+      var s = b.getAttribute("data-s"), t = T[s];
+      bs.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      tooth.setAttribute("data-s", s);
+      box.innerHTML = "<h3>" + t[0] + '</h3><span class="sy">' + t[1] + "</span><p>" + t[2] + "</p>";
+      if (G && !reduce) G.fromTo(box.children, {opacity: 0, x: 12}, {opacity: 1, x: 0, duration: .5, stagger: .06, ease: "power2.out"});
+    }); });
+  })();
+
+  /* tour scroller */
+  (function(){
+    var sc = $("#trS"), p = $("#trP"), n = $("#trN");
+    function step(){ var f = $("figure", sc); return f ? f.getBoundingClientRect().width + parseFloat(getComputedStyle(sc).columnGap || 20) : 280; }
+    function upd(){ p.disabled = sc.scrollLeft < 4; n.disabled = sc.scrollLeft + sc.clientWidth > sc.scrollWidth - 4; }
+    p.addEventListener("click", function(){ sc.scrollBy({left: -step(), behavior: reduce ? "auto" : "smooth"}); });
+    n.addEventListener("click", function(){ sc.scrollBy({left: step(), behavior: reduce ? "auto" : "smooth"}); });
+    sc.addEventListener("keydown", function(e){ if (e.key === "ArrowRight"){ e.preventDefault(); n.click(); } if (e.key === "ArrowLeft"){ e.preventDefault(); p.click(); } });
+    sc.addEventListener("scroll", upd, {passive: true}); addEventListener("resize", upd); upd();
+  })();
+
+  /* one-way motion */
+  var items = [];
+  function oneWay(el, tl, line){ tl.pause(0); items.push({el: el, tl: tl, line: line || .88, on: false}); }
+  function tick(){
+    var vh = innerHeight;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], top = it.el.getBoundingClientRect().top;
+      if (!it.on && top < vh * it.line){ it.on = true; it.tl.restart(true); }
+      else if (it.on && top > vh + 40){ it.on = false; it.tl.pause(0); }
+    }
+    hd.classList.toggle("sc", scrollY > 30);
+  }
+
+  if (G && !reduce){
+    var KY = MOB ? .55 : 1;
+    $$("[data-split]").forEach(function(h){
+      oneWay(h, G.timeline().fromTo(h.querySelectorAll(".ch"), {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .7, ease: "back.out(2)", stagger: .035}), .9);
+    });
+    $$("[data-rv]").forEach(function(el){
+      oneWay(el, G.timeline().fromTo(el, {opacity: 0, y: 30 * KY}, {opacity: 1, y: 0, duration: 1, ease: "power3.out"}), .88);
+    });
+    [".pm-l", ".mn-l"].forEach(function(sel){
+      var box = $(sel); if (!box) return;
+      items.forEach(function(it){ if (it.el.parentNode === box){ var k = [].indexOf.call(box.children, it.el); it.tl.delay((MOB && sel === ".mn-l" ? 0 : k % (sel === ".mn-l" ? 3 : 5)) * (MOB ? .06 : .12)); } });
+    });
+    var ln = $("#pmLn");
+    oneWay($("#pmL"), G.timeline().fromTo(ln, MOB ? {scaleY: 0} : {scaleX: 0}, MOB ? {scaleY: 1, duration: 1.8, ease: "power2.inOut"} : {scaleX: 1, duration: 1.6, ease: "power2.inOut"}), .8);
+    var bars = $$("#tl b");
+    if (bars.length) oneWay($("#tl"), G.timeline().fromTo(bars, {scaleX: 0}, {scaleX: 1, duration: .9, ease: "power3.out", stagger: .15}), .9);
+  } else {
+    $$("[data-rv]").forEach(function(el){ el.style.opacity = 1; });
+  }
+
+  /* map loads only when near */
+  var gm = $("#gmap"), mapOn = false;
+  function loadMap(){ if (mapOn) return; mapOn = true; var f = document.createElement("iframe"); f.title = "湯原歯科クリニックの地図"; f.loading = "lazy"; f.referrerPolicy = "no-referrer-when-downgrade"; f.src = gm.getAttribute("data-src"); gm.appendChild(f); }
+  if ("IntersectionObserver" in window){ new IntersectionObserver(function(es, io){ if (es[0].isIntersecting){ loadMap(); io.disconnect(); } }, {rootMargin: "600px 0px"}).observe(gm); } else loadMap();
+
+  /* hero: the house window slides sideways by itself */
+  (function(){
+    var tr = $("#hsT"), fs = $$("figure", tr), N = fs.length, i = 0, HOLD = 4.2, nEl = $("#hsN"), cEl = $("#hsC"), bar = $("#hsB");
+    if (!G || reduce){ return; }
+    tr.appendChild(fs[0].cloneNode(true)).setAttribute("aria-hidden", "true");
+    function label(){ var k = i % N; nEl.textContent = ("0" + (k + 1)).slice(-2); cEl.textContent = fs[k].getAttribute("data-c"); }
+    function run(){ G.fromTo(bar, {scaleX: 0}, {scaleX: 1, duration: HOLD, ease: "none"}); G.delayedCall(HOLD, next); }
+    function next(){
+      i++;
+      G.to(tr, {xPercent: -100 * i, duration: 1.1, ease: "power3.inOut", onComplete: function(){ if (i === N){ i = 0; G.set(tr, {xPercent: 0}); } }});
+      G.fromTo($$("img", tr)[i], {scale: 1.08}, {scale: 1, duration: 1.6, ease: "power3.out"});
+      setTimeout(label, 450);
+      run();
+    }
+    label(); run();
+  })();
+
+  tick();
+  addEventListener("load", tick);
+})();
+</script>
+</body>
+</html>
